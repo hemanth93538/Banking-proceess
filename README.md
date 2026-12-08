@@ -18,7 +18,7 @@ graph TD
     Notif[notification-service :8085]
     Audit[audit-service :8086]
 
-    PG[(PostgreSQL)]##Arun Kumar(arunks1817-debug)
+    PG[(PostgreSQL)]
     Kafka[(Kafka)]
     Redis[(Redis)]
 
